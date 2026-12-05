@@ -56,3 +56,7 @@ Month 1 complete. Straight-line distance is a deliberate placeholder for the pro
 - Week 11: CRS and spatial operations. Reprojected to EPSG:32631 and measured the length of road
 - Week 12: Rasters. Computed index for the study area and summarised it per polygon.
 - Week 13: Batch processing. batch_convert.py converts lga facility files with logging.
+- Week 14: Pipeline. One command builds ward-level health facility accessbility and encironmental indicators for 12 wards in Ibadan.
+
+## Month 3 reflection
+Building an end-to-end geospatial pipeline shifted my workflow from running isolated scripts to structuring reproducible, modular code (ward_tools.py + pipeline.py). Separating data loading, CRS validation, spatial analysis, sanity checks, and exports made debugging much easier and ensured that outputs from GeoPackages to summary maps can be regenerated reliably with a single command.
